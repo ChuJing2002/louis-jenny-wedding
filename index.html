@@ -565,31 +565,37 @@
       50% { height: 14px; }
     }
 
+    /* Fold-Back Button positioned at the dead center of the entire screen */
     .fold-back-btn {
-      pointer-events: none;
-      opacity: 0;
-      transform: translateY(14px) scale(0.96);
-      background: linear-gradient(135deg, #c9867d 0%, #a86158 100%);
-      color: #fffaf5;
-      border: none;
-      padding: 13px 26px;
-      border-radius: 999px;
-      font-family: 'Nunito', sans-serif;
-      font-size: 0.98rem;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      cursor: pointer;
-      box-shadow:
-        0 12px 28px rgba(158, 90, 82, 0.36),
-        inset 0 1px 0 rgba(255, 255, 255, 0.35);
-      display: inline-flex;
-      align-items: center;
-      gap: 9px;
-      transition:
-        opacity 0.9s ease,
-        transform 0.9s cubic-bezier(0.22, 1, 0.36, 1),
-        box-shadow 0.25s ease;
-    }
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        z-index: 70;
+        pointer-events: none;
+        opacity: 0;
+        transform: translate(-50%, calc(-50% + 14px)) scale(0.96);
+        background: linear-gradient(135deg, #c9867d 0%, #a86158 100%);
+        color: #fffaf5;
+        border: 1.5px solid rgba(255, 250, 245, 0.65);
+        padding: 14px 28px;
+        border-radius: 999px;
+        font-family: 'Nunito', sans-serif;
+        font-size: 0.98rem;
+        font-weight: 700;
+        letter-spacing: 0.02em;
+        white-space: nowrap;
+        cursor: pointer;
+        box-shadow:
+          0 14px 34px rgba(58, 32, 26, 0.45),
+          inset 0 1px 0 rgba(255, 255, 255, 0.35);
+        display: inline-flex;
+        align-items: center;
+        gap: 9px;
+        transition:
+          opacity 0.9s ease,
+          transform 0.9s cubic-bezier(0.22, 1, 0.36, 1),
+          box-shadow 0.25s ease;
+      }
 
     .fold-back-btn.visible {
       opacity: 1;
